@@ -1,0 +1,8 @@
+node_modules/
+dist/
+tenants/
+*.js.map
+*.d.ts
+!src/**/*.d.ts
+.env
+cdk.out/
